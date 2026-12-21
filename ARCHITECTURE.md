@@ -43,3 +43,9 @@ Level text lives in the language packs. Code inside levels (starter code, expect
 ## Tests
 
 `test/harness.ts` runs the worker logic in Node. `test/levels.test.ts` proves every level's break step really breaks and every reference fix passes. `test/errors.test.ts` covers the friendly messages across engine wordings.
+
+## Pre-release security review
+
+Backfilled on 2026-12-21 with DeepSeek (a different AI from the one that built it), against 12 points: secrets, headers/CSP, CORS, rate limits, upload limits, deps, debug off, private files, sandbox escape/input validation, XSS, storage/privacy, CI security.
+
+Result: no FAIL (9 PASS, 3 NA). CI actions pinned to commit SHAs, audit at moderate.
