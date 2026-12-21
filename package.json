@@ -1,0 +1,25 @@
+{
+  "name": "kodeboom-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kodeboom JS: learn JavaScript by breaking it. Friendly errors, levels, a final project. All in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build -c vite.worker.config.ts && vite build -c vite.tsworker.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "check": "tsc -p tsconfig.json --noEmit && vitest run && vite build && vite build -c vite.worker.config.ts && vite build -c vite.tsworker.config.ts"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}
